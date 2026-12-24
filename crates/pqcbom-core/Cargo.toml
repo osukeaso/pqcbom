@@ -1,0 +1,10 @@
+[package]
+name = "pqcbom-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+aho-corasick = "=1.1.5"
+serde = { version = "=1.0.230", features = ["derive"] }
+sha2 = "=0.10.9"

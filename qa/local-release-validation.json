@@ -1,0 +1,462 @@
+{
+  "scope": "Realized local validation; fixtures are generated test inputs, never customer binaries. Core source and nine small linked structural fixtures are bundled. Full report/CBOM, archive, batch and MCP implementation and large linked crypto fixtures are outside this public distribution.",
+  "public_summary": {
+    "offline_test_result": {
+      "passed": 27,
+      "total": 27,
+      "signature_unit_tests": 7,
+      "structural_parser_tests": 16,
+      "summary_unit_tests": 2,
+      "cli_tests": 2
+    },
+    "format_source_sha256": "36bcecdcc66102307d515aa1f1c05f59f3fff4a75debd4ef60187257d5a021b1",
+    "signature_source_sha256": "d05003d70239ce5dceb08e084d5feed195587c8a89108d8aa5af42cb610d7b2a",
+    "cargo_lock_sha256": "d1557b90379fe7b4766e9d8f43cc94c6608ea7d9c9ed8a185603781e98c64972",
+    "release_sample": {
+      "path": "qa/sample-summary.json",
+      "sha256": "b2652c5ba2a6f1fa47790393fa474453299d63f92fa23770572f8a743541054f",
+      "exit": 0,
+      "format": "WASM",
+      "bytes": 100,
+      "findings_count": 1,
+      "reference_offset": 91
+    },
+    "composite_action_hosted_execution": false
+  },
+  "local_full_version": {
+    "source_qa_sha256": "9bd76df7fb7e3cab365ff111cbf2c86fa93a8df94f887c5e01c5b4f27b0f046e",
+    "native_sha256": "08a4b44668542412f0cbff29dd84a42add9729e2d5370dd770289ff64373c85c",
+    "core_tests_passed": 23,
+    "archive_tests_passed": 6,
+    "cyclonedx_1_6_schema_sha256": "18f57f7482593bad9f21b4feed09084640cbeff419d62ad5090c5ceccca5b37d",
+    "individual_schema_valid": 17,
+    "individual": [
+      {
+        "name": "compiled.wasm",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "028f8e73b69f3d384fec9c014480dc55d0af19865394988f0395ed63e6e1eacb",
+        "cbom_sha256": "1920bb8e87effec6a55e02aa3d672a92dced9dab5b1bc96d6e8033f6f2f7018e",
+        "file_sha256": "92034dd9cfe228be536ef5acabebb83f4d189464c34db026942a48e68c86c33d",
+        "format": "WASM",
+        "architecture": "wasm32",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "elf32.so",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "e1186c0ba850797ad6fc77e876ea873dc5cc9c8970a690d285d43ecd37d2a716",
+        "cbom_sha256": "049b02d8cca4da505555069cd1d4f18a06d4f7e8cf06a582c69fe4980f5f85cb",
+        "file_sha256": "f361dcbd2522accb15c4f1ffb692a46d853f606a8291f84ffec2adc5d63a2831",
+        "format": "ELF",
+        "architecture": "x86",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "elf64-be.so",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "392998acf8d72abc2ffe7d70545800fce23e213ae683fddf9792816038564a6e",
+        "cbom_sha256": "e90505289be8ba30efaadffa154ec7e21ed7b75ac6bc2f7b3dc0be8571fd0674",
+        "file_sha256": "00e9696fee1930d3e4e6cbd03e7ebb3a648852fb6b2d5f7a09b477f124141e5d",
+        "format": "ELF",
+        "architecture": "powerpc64",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "elf64.so",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "a79012462185d6f72892beb9ed05e760bc5909706579ea62c9c88f677ae8e308",
+        "cbom_sha256": "10d1918ce3d9284261c2d65d70feb272378aac181de8c551d89cd413bf8e35a0",
+        "file_sha256": "1a2767dac403b08e83488b3bf912539bf0e39cd5103e8f2a78e66c1ac2142732",
+        "format": "ELF",
+        "architecture": "x86_64",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "macho-arm64.dylib",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "57f23c3a4c68930cf80c37e94ba15be8e1934a8b1faf4c5d48c3718024f2a902",
+        "cbom_sha256": "6550a8c448e671367cb46cc3a55d65faf34168e25093a037429aa493d0ff970b",
+        "file_sha256": "a8da6fa3f530c262b1b3fc5ccf3537ebc56f59f0124c706dc2d5b119c32dfefb",
+        "format": "Mach-O",
+        "architecture": "aarch64",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "macho-universal.dylib",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "760c27d4edacfbd2e740b943ae51c7129f21e0749d392dfb18f590bd85146921",
+        "cbom_sha256": "15ea5cb7bc7b0d50742e2809732488e3b3311f1219dfd09e579f0e607cd62079",
+        "file_sha256": "ca1d9f804408f48dbd3957a3e4d7f0c76cd32765a6de24fe9c1a55e40d34dc90",
+        "format": "Mach-O",
+        "architecture": "universal(x86_64,aarch64)",
+        "findings": 2,
+        "bundled": true
+      },
+      {
+        "name": "macho-x86_64.dylib",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "0e84458b4c1b774bff8580d44a2168f9058e724492a7d5d7801315437daec5c9",
+        "cbom_sha256": "212951b9a39caa918eef378c4a172a3809eb15bb12ff3281e73cb8edb1964f74",
+        "file_sha256": "e5a254732b678a7bb7f53b9590295e1e41828f6a29f29b0fda4dbb5846c03476",
+        "format": "Mach-O",
+        "architecture": "x86_64",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "pe32.dll",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "36777e11c98e18ac23e9da2d977af5ac79d79db1e17e9453313f6a85fabe0b9a",
+        "cbom_sha256": "625ec307ed9e52930e41b424abbda91b5d207a136f9ca98076a55a2dd26d6081",
+        "file_sha256": "e493fbb99057d859f92b2710e8e29e90531dab2af59742a5ed8527a6c9ce4edf",
+        "format": "PE",
+        "architecture": "x86",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "pe64.dll",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "e9361c4d4a569674b2d63b06340ac7e5de869d5ed30a71ba08ec9245fb06706b",
+        "cbom_sha256": "f11f01845d8390d5f7d40bfd89fd0a933bd7aa57230b79625ae77c24353e8d6d",
+        "file_sha256": "a87a78a197a3845c45466591ee4b40a9f151d3e8b7113520bcaecb4c060c4f22",
+        "format": "PE",
+        "architecture": "x86_64",
+        "findings": 1,
+        "bundled": true
+      },
+      {
+        "name": "sample.exe",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "4f097953a67e76792c2cdca6a64320d52ea0f2c05f54156d9c69dba1c7e2bc37",
+        "cbom_sha256": "729fb3cba08a74aeeb5dd667e46c78cc4fbec376451ebd742302a4f0d3647dfd",
+        "file_sha256": "9e981c8c14a180748a74428dca057c6a553a90b11db84722212793afde32dbce",
+        "format": "PE",
+        "architecture": "x86_64",
+        "findings": 5,
+        "bundled": false
+      },
+      {
+        "name": "sample.wasm",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "7ea78886455bd77089093b8825d7726e44fcfdb96d24383467a622d71c3e6e31",
+        "cbom_sha256": "6a81060b245e40b83476a1a090ce6a7c20efef94341d3bbaa0af14ffb56df5cf",
+        "file_sha256": "40c40b4b3672496a94a2640ba2c7958b9c7c0b2717441f67bc7537ffe9a71b78",
+        "format": "WASM",
+        "architecture": "wasm32",
+        "findings": 6,
+        "bundled": false
+      },
+      {
+        "name": "mlkem_fixture_pe.exe",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "bd241b7e81395e0f5a3873012524f17d1c60cee482e5bedf99dbcba087e80e60",
+        "cbom_sha256": "42c9d0758923f662374e4e7282107d60ff1c4a147532412956cb7da0f019d9cf",
+        "file_sha256": "d629e7733f84abba7c0fdc08fd2b5be3e8dd6030eeceb6fd3b8ddf76824a294a",
+        "format": "PE",
+        "architecture": "x86_64",
+        "findings": 1,
+        "bundled": false
+      },
+      {
+        "name": "mlkem_fixture_wasm.wasm",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "e7abac999697748e4c737127d82ab0f660a002ce800db2c370147b6592a50e85",
+        "cbom_sha256": "2937db2de186301a0e3ef5debdfe8d323d0f2568d4c07f3941b1877816c111a3",
+        "file_sha256": "f562cf6db5b034ea3e3107341daa9b9f75ebb4d3285839ddecabbdb48092adfd",
+        "format": "WASM",
+        "architecture": "wasm32",
+        "findings": 1,
+        "bundled": false
+      },
+      {
+        "name": "cross-crypto-elf.so",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "1515e8b1fd88e74d168f281aa40345fa0953f2bac0f420c2e3ecf2de4c47e94f",
+        "cbom_sha256": "350dd876f6182515267bdbb7429cddf7ee7a28e4791d4758e75bfac4726ae522",
+        "file_sha256": "b756947584b096e6f64049fe76dbaf9414496608ac50ace9ef86ea40fe3e2a92",
+        "format": "ELF",
+        "architecture": "x86_64",
+        "findings": 3,
+        "bundled": false
+      },
+      {
+        "name": "cross-crypto-macho-arm64.dylib",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "d788d0ef276363a39c7917c1656685f968f59a28eb13097baa3cacf48abd7632",
+        "cbom_sha256": "05871c22dda90b9682bdd1e74fe032b61251d87a6b30226f5b7b55a69711457d",
+        "file_sha256": "eade51d8bbed6e95f00f6ed40ba4f05f9760745667483a0833a4e0bd44cbe81d",
+        "format": "Mach-O",
+        "architecture": "aarch64",
+        "findings": 2,
+        "bundled": false
+      },
+      {
+        "name": "cross-crypto-macho-universal.dylib",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "bb9fe624a06babb8736d1b65d28d561526e758865bb563db27c969e6ef5e3850",
+        "cbom_sha256": "115aac90c705f154227b25425e0f9a36b9abb22fb6f457395e68bfe7a4005300",
+        "file_sha256": "32e3e427c1789e507a4caf107b4f751d37b6ba10f2477c3e4de0be1a80ac4ef7",
+        "format": "Mach-O",
+        "architecture": "universal(x86_64,aarch64)",
+        "findings": 5,
+        "bundled": false
+      },
+      {
+        "name": "cross-crypto-macho-x86_64.dylib",
+        "exit": 0,
+        "schema_valid": true,
+        "report_sha256": "97b3a2e03cd94b6e67f2cfdbb8c2878def76abee62d9b371aa2085b260b8566c",
+        "cbom_sha256": "b970d52723b35b59fc234077c877f1f137f46546162fe66ccb3a8f70cc09e033",
+        "file_sha256": "b4eceabd4815a1ba6c97145e3f5d4c7906db613454225d99f2495ffb27d84414",
+        "format": "Mach-O",
+        "architecture": "x86_64",
+        "findings": 3,
+        "bundled": false
+      }
+    ],
+    "aggregate_schema_valid": 3,
+    "aggregate": [
+      {
+        "name": "archive-nested",
+        "exit": 2,
+        "schema_valid": true,
+        "report_sha256": "020ef019eb62369731053422fb4476cda6331bb2f21a570f4d4fb7286745a7d4",
+        "cbom_sha256": "05ad95db1da94ef364b529518978f15534a9b1eb569cd532708d53ee0030f4cf",
+        "items": 1,
+        "limited": false,
+        "findings": 6,
+        "skipped_count": 0
+      },
+      {
+        "name": "archive-mixed",
+        "exit": 3,
+        "schema_valid": true,
+        "report_sha256": "caee70511459e770d7fdc27a774f58370dfe6e72848a9dc704d96bcfc125a47a",
+        "cbom_sha256": "450c42b5758513bccc0c2fd90dd34c8186eacd03c66ff4cd5fe814fa8937a714",
+        "items": 1,
+        "limited": true,
+        "findings": 6,
+        "skipped_count": 1
+      },
+      {
+        "name": "batch",
+        "exit": 2,
+        "schema_valid": true,
+        "report_sha256": "fee244cb944ec9006a735a6c883a3e32ef60f1d9194f2fc035ed44bf07cbf3a0",
+        "cbom_sha256": "596a40efbecd3d9b22e2611efff930b363ac84907c789e7320becdf1d3010570",
+        "items": 2,
+        "limited": false,
+        "findings": 12,
+        "skipped_count": 0
+      }
+    ],
+    "batch_input_unchanged": true,
+    "mcp_checks": {
+      "initialize": true,
+      "tools_list": true,
+      "sample_summary": true,
+      "outside_root_blocked": true
+    },
+    "ci_classical_match_exit": 2,
+    "ci_incomplete_exit": 3,
+    "runtime_execution_of_foreign_binaries": false
+  },
+  "real_mlkem_fixtures": {
+    "source_qa_sha256": "fe1b71d93b494cfec28ff64793344a279d89be1de2448a5d10642afdea89bf04",
+    "scope": "Real optimized, symbol-stripped RustCrypto ml-kem 0.3.8 binaries compiled locally from the fixture harness. Public NIST ACVP test vectors only.",
+    "bundled": false,
+    "selftest_each": {
+      "compared": 7,
+      "passed": 7
+    },
+    "public_vector_manifest_sha256": "add18bea3620f6350c0fb2cf8fbd469a08b2cc8da3c57c84fb775ea8c1a490ff",
+    "fixtures": [
+      {
+        "file": "mlkem_fixture_pe.exe",
+        "sha256": "d629e7733f84abba7c0fdc08fd2b5be3e8dd6030eeceb6fd3b8ddf76824a294a",
+        "bytes": 1009152,
+        "format": "PE",
+        "architecture": "x86_64",
+        "reported_findings": 1,
+        "independent_raw_table_matches": [
+          784552
+        ],
+        "independent_raw_table_sha256": "0fb5af5ce71e8fe7d0780097e9f0a9eb344e5f513f19d580b6c04b3be4dfac89",
+        "finding_length": 254,
+        "schema_valid": true,
+        "report_sha256": "bd241b7e81395e0f5a3873012524f17d1c60cee482e5bedf99dbcba087e80e60",
+        "cbom_sha256": "42c9d0758923f662374e4e7282107d60ff1c4a147532412956cb7da0f019d9cf"
+      },
+      {
+        "file": "mlkem_fixture_wasm.wasm",
+        "sha256": "f562cf6db5b034ea3e3107341daa9b9f75ebb4d3285839ddecabbdb48092adfd",
+        "bytes": 59143,
+        "format": "WASM",
+        "architecture": "wasm32",
+        "reported_findings": 1,
+        "independent_raw_table_matches": [
+          57515
+        ],
+        "independent_raw_table_sha256": "0fb5af5ce71e8fe7d0780097e9f0a9eb344e5f513f19d580b6c04b3be4dfac89",
+        "finding_length": 254,
+        "schema_valid": true,
+        "report_sha256": "e7abac999697748e4c737127d82ab0f660a002ce800db2c370147b6592a50e85",
+        "cbom_sha256": "2937db2de186301a0e3ef5debdfe8d323d0f2568d4c07f3941b1877816c111a3"
+      }
+    ]
+  },
+  "other_real_linked_pe_wasm_samples": {
+    "bundled": false,
+    "scope": "Linked SHA-2 and Ed25519 implementation fixtures with explicit DER identifiers including an ML-KEM-768 identifier. The ML-KEM-768 identifier in these two samples is metadata, not an implementation detection.",
+    "samples": [
+      {
+        "format": "PE",
+        "architecture": "x86_64",
+        "size": 366080,
+        "file_sha256": "9e981c8c14a180748a74428dca057c6a553a90b11db84722212793afde32dbce",
+        "findings_count": 5,
+        "families": {
+          "classical-pkc": 3,
+          "hash": 1,
+          "post-quantum": 1
+        },
+        "mlkem_identifier_reference_hits": 1
+      },
+      {
+        "format": "WASM",
+        "architecture": "wasm32",
+        "size": 80450,
+        "file_sha256": "40c40b4b3672496a94a2640ba2c7958b9c7c0b2717441f67bc7537ffe9a71b78",
+        "findings_count": 6,
+        "families": {
+          "hash": 1,
+          "classical-pkc": 4,
+          "post-quantum": 1
+        },
+        "mlkem_identifier_reference_hits": 1
+      }
+    ]
+  },
+  "real_cross_linked_fixtures": {
+    "source_qa_sha256": "cdf432e265b2762b84b12ea6d48549c7004d148f6e8863bfcaf3c2433dd156c0",
+    "bundled": false,
+    "scope": "Optimized no_std linked RustCrypto sha2, ed25519-dalek and ml-kem; no manually inserted DER identifier bytes. The foreign targets were not executed. The linked ARM64 ML-KEM implementation did not yield a recognized NTT-table hit; the linked SHA-2 implementations in these cross artifacts did not yield recognized implementation signatures.",
+    "results": [
+      {
+        "name": "cross-crypto-elf.so",
+        "format": "ELF",
+        "architecture": "x86_64",
+        "bytes": 200872,
+        "sha256": "b756947584b096e6f64049fe76dbaf9414496608ac50ace9ef86ea40fe3e2a92",
+        "report_sha256": "1515e8b1fd88e74d168f281aa40345fa0953f2bac0f420c2e3ecf2de4c47e94f",
+        "cbom_sha256": "350dd876f6182515267bdbb7429cddf7ee7a28e4791d4758e75bfac4726ae522",
+        "schema_error_count": 0,
+        "findings_count": 3,
+        "mlkem_table_hits": 1,
+        "edwards25519_constant_hits": 2,
+        "sha2_implementation_hits": 0
+      },
+      {
+        "name": "cross-crypto-macho-arm64.dylib",
+        "format": "Mach-O",
+        "architecture": "aarch64",
+        "bytes": 165728,
+        "sha256": "eade51d8bbed6e95f00f6ed40ba4f05f9760745667483a0833a4e0bd44cbe81d",
+        "report_sha256": "d788d0ef276363a39c7917c1656685f968f59a28eb13097baa3cacf48abd7632",
+        "cbom_sha256": "05871c22dda90b9682bdd1e74fe032b61251d87a6b30226f5b7b55a69711457d",
+        "schema_error_count": 0,
+        "findings_count": 2,
+        "mlkem_table_hits": 0,
+        "edwards25519_constant_hits": 2,
+        "sha2_implementation_hits": 0
+      },
+      {
+        "name": "cross-crypto-macho-universal.dylib",
+        "format": "Mach-O",
+        "architecture": "universal(x86_64,aarch64)",
+        "bytes": 411488,
+        "sha256": "32e3e427c1789e507a4caf107b4f751d37b6ba10f2477c3e4de0be1a80ac4ef7",
+        "report_sha256": "bb9fe624a06babb8736d1b65d28d561526e758865bb563db27c969e6ef5e3850",
+        "cbom_sha256": "115aac90c705f154227b25425e0f9a36b9abb22fb6f457395e68bfe7a4005300",
+        "schema_error_count": 0,
+        "findings_count": 5,
+        "mlkem_table_hits": 1,
+        "edwards25519_constant_hits": 4,
+        "sha2_implementation_hits": 0
+      },
+      {
+        "name": "cross-crypto-macho-x86_64.dylib",
+        "format": "Mach-O",
+        "architecture": "x86_64",
+        "bytes": 213496,
+        "sha256": "b4eceabd4815a1ba6c97145e3f5d4c7906db613454225d99f2495ffb27d84414",
+        "report_sha256": "97b3a2e03cd94b6e67f2cfdbb8c2878def76abee62d9b371aa2085b260b8566c",
+        "cbom_sha256": "b970d52723b35b59fc234077c877f1f137f46546162fe66ccb3a8f70cc09e033",
+        "schema_error_count": 0,
+        "findings_count": 3,
+        "mlkem_table_hits": 1,
+        "edwards25519_constant_hits": 2,
+        "sha2_implementation_hits": 0
+      }
+    ]
+  },
+  "published_parameter_checks": {
+    "source_qa_sha256": "8fb06d9e943f75d1924ef39fda9b734c62bceaffd0a866ae00a4f8d5d0033b57",
+    "source_sha256": "d05003d70239ce5dceb08e084d5feed195587c8a89108d8aa5af42cb610d7b2a",
+    "curve_order_generator_matches": 8,
+    "curve_order_generator_total": 8,
+    "independent_curve_prime_formula_matches": 6,
+    "prime_formula_scope": "Six curves checked independently; brainpool prime formulas were not independently checked.",
+    "fips_tables": [
+      {
+        "standard": "FIPS 203",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf",
+        "pdf_sha256": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+        "pdf_bytes": 1252341,
+        "page_index": 52,
+        "printed_entries": 128,
+        "matched_entries": 128,
+        "difference_count": 0,
+        "integer_array_sha256": "1b150cbb8b66134f36676b0cb1a3b826b1fd25a9262eda630016432013a2e269"
+      },
+      {
+        "standard": "FIPS 204",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf",
+        "pdf_sha256": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+        "pdf_bytes": 3291746,
+        "page_index": 60,
+        "printed_entries": 256,
+        "matched_entries": 256,
+        "difference_count": 0,
+        "integer_array_sha256": "a3beafccb87def3afb5e616441ccd6977f3167412bfbd5d1983899a0ba8b4552"
+      }
+    ]
+  },
+  "limitations": [
+    "A match is static evidence at an observed byte location; no match does not establish absence of cryptography.",
+    "PQC implementation misses occurred in linked ARM64 ML-KEM, and SHA-2 implementation misses occurred in tested cross artifacts.",
+    "The ledger reports local observations; there is no claim of a comprehensive scanner or runtime reachability analysis."
+  ]
+}

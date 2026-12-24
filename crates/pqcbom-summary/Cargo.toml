@@ -1,0 +1,9 @@
+[package]
+name = "pqcbom-summary"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+pqcbom-core = { path = "../pqcbom-core" }
+serde_json = "=1.0.157"

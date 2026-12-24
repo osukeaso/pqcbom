@@ -1,0 +1,9 @@
+[workspace]
+members = ["crates/pqcbom-core", "crates/pqcbom-summary"]
+resolver = "2"
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
+panic = "abort"

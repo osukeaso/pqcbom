@@ -1,0 +1,155 @@
+{
+  "fixture_scope": "Public DER OID fixture; not independently linked third-party cryptographic libraries and not executed.",
+  "llvm": "22.1.0",
+  "lld": "LLD 23.1.5 (https://github.com/rust-lang/llvm-project.git 0a5579eb649d3634a9c30ac873300cc2944fa070) (compatible with GNU linkers)",
+  "artifacts": [
+    {
+      "name": "elf64.so",
+      "target": "x86_64-unknown-linux-gnu",
+      "link_args": [
+        "-flavor",
+        "gnu",
+        "-shared",
+        "-s",
+        "-o",
+        "elf64.so",
+        "elf64.o"
+      ],
+      "size": 1616,
+      "sha256": "1a2767dac403b08e83488b3bf912539bf0e39cd5103e8f2a78e66c1ac2142732"
+    },
+    {
+      "name": "elf32.so",
+      "target": "i386-unknown-linux-gnu",
+      "link_args": [
+        "-flavor",
+        "gnu",
+        "-shared",
+        "-s",
+        "-o",
+        "elf32.so",
+        "elf32.o"
+      ],
+      "size": 1208,
+      "sha256": "f361dcbd2522accb15c4f1ffb692a46d853f606a8291f84ffec2adc5d63a2831"
+    },
+    {
+      "name": "elf64-be.so",
+      "target": "powerpc64-unknown-linux-gnu",
+      "link_args": [
+        "-flavor",
+        "gnu",
+        "-shared",
+        "-s",
+        "-o",
+        "elf64-be.so",
+        "elf64-be.o"
+      ],
+      "size": 2240,
+      "sha256": "00e9696fee1930d3e4e6cbd03e7ebb3a648852fb6b2d5f7a09b477f124141e5d"
+    },
+    {
+      "name": "pe64.dll",
+      "target": "x86_64-pc-windows-msvc",
+      "link_args": [
+        "-flavor",
+        "link",
+        "/DLL",
+        "/NOENTRY",
+        "/NODEFAULTLIB",
+        "/EXPORT:fixture_address",
+        "/OUT:pe64.dll",
+        "pe64.obj"
+      ],
+      "size": 2048,
+      "sha256": "a87a78a197a3845c45466591ee4b40a9f151d3e8b7113520bcaecb4c060c4f22"
+    },
+    {
+      "name": "pe32.dll",
+      "target": "i686-pc-windows-msvc",
+      "link_args": [
+        "-flavor",
+        "link",
+        "/DLL",
+        "/NOENTRY",
+        "/NODEFAULTLIB",
+        "/EXPORT:fixture_address",
+        "/OUT:pe32.dll",
+        "pe32.obj"
+      ],
+      "size": 2560,
+      "sha256": "e493fbb99057d859f92b2710e8e29e90531dab2af59742a5ed8527a6c9ce4edf"
+    },
+    {
+      "name": "macho-x86_64.dylib",
+      "target": "x86_64-apple-macosx11.0.0",
+      "link_args": [
+        "-flavor",
+        "darwin",
+        "-dylib",
+        "-arch",
+        "x86_64",
+        "-platform_version",
+        "macos",
+        "11.0",
+        "11.0",
+        "-install_name",
+        "@rpath/pqcbom-fixture.dylib",
+        "-S",
+        "-x",
+        "-o",
+        "macho-x86_64.dylib",
+        "macho-x86_64.o"
+      ],
+      "size": 4176,
+      "sha256": "e5a254732b678a7bb7f53b9590295e1e41828f6a29f29b0fda4dbb5846c03476"
+    },
+    {
+      "name": "macho-arm64.dylib",
+      "target": "arm64-apple-macosx11.0.0",
+      "link_args": [
+        "-flavor",
+        "darwin",
+        "-dylib",
+        "-arch",
+        "arm64",
+        "-platform_version",
+        "macos",
+        "11.0",
+        "11.0",
+        "-install_name",
+        "@rpath/pqcbom-fixture.dylib",
+        "-S",
+        "-x",
+        "-o",
+        "macho-arm64.dylib",
+        "macho-arm64.o"
+      ],
+      "size": 16768,
+      "sha256": "a8da6fa3f530c262b1b3fc5ccf3537ebc56f59f0124c706dc2d5b119c32dfefb"
+    },
+    {
+      "name": "compiled.wasm",
+      "target": "wasm32-unknown-unknown",
+      "link_args": [
+        "-flavor",
+        "wasm",
+        "--no-entry",
+        "--export=fixture_address",
+        "--strip-all",
+        "-o",
+        "compiled.wasm",
+        "compiled.o"
+      ],
+      "size": 100,
+      "sha256": "92034dd9cfe228be536ef5acabebb83f4d189464c34db026942a48e68c86c33d"
+    },
+    {
+      "name": "macho-universal.dylib",
+      "target": "fat_arch_64 of linked x86_64 and arm64 dylibs",
+      "link_args": [],
+      "size": 29056,
+      "sha256": "ca1d9f804408f48dbd3957a3e4d7f0c76cd32765a6de24fe9c1a55e40d34dc90"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: PQCBOM binary summary
+description: Read a single local binary and return a bounded cryptographic-evidence JSON summary.
+inputs:
+  binary-path:
+    description: Path to the regular binary file in the caller's runner workspace.
+    required: true
+outputs:
+  summary:
+    description: JSON summary, including counts and at most three evidence records.
+    value: ${{ steps.inspect.outputs.summary }}
+runs:
+  using: composite
+  steps:
+    - id: inspect
+      shell: bash
+      env:
+        PQCBOM_BINARY: ${{ inputs.binary-path }}
+        PQCBOM_SOURCE: ${{ github.action_path }}
+      run: |
+        set -eu
+        summary=$(cargo run --quiet --release --locked --manifest-path "$PQCBOM_SOURCE/Cargo.toml" -p pqcbom-summary -- -- "$PQCBOM_BINARY")
+        {
+          printf '%s\n' 'summary<<__PQCBOM_JSON__'
+          printf '%s\n' "$summary"
+          printf '%s\n' '__PQCBOM_JSON__'
+        } >> "$GITHUB_OUTPUT"

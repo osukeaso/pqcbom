@@ -1,0 +1,32 @@
+{
+  "format": "WASM",
+  "architecture": "wasm32",
+  "size": 100,
+  "sha256": "92034dd9cfe228be536ef5acabebb83f4d189464c34db026942a48e68c86c33d",
+  "findings_count": 1,
+  "families": {
+    "classical-pkc": 1
+  },
+  "payload_findings": 1,
+  "signature_findings": 0,
+  "import_count": 0,
+  "first_three": [
+    {
+      "algorithm": "EC public key",
+      "family": "classical-pkc",
+      "evidence": "DER OBJECT IDENTIFIER reference",
+      "offset": 91,
+      "length": 9,
+      "section": "data[0] memory[0]",
+      "virtual_address": "65536",
+      "oid": "1.2.840.10045.2.1",
+      "confidence": "identifier-reference",
+      "signature_region": false
+    }
+  ],
+  "limited": false,
+  "warnings": [
+    "WASM import/data/code boundaries are decoded. Other section semantics and instruction validity are not fully validated."
+  ],
+  "interpretation": "Observable static binary patterns only. No match does not establish absence of cryptography."
+}
