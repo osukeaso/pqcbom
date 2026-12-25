@@ -1,4 +1,6 @@
 # PQCBOM summary
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-osukeaso-pqcbom-f8834367/badge.svg)](https://www.tensorblock.co/mcp/servers/github-osukeaso-pqcbom-f8834367)
+
 
 Inspect a binary locally for exact cryptographic constants, DER OID references and a bounded set of immediate-load patterns. The summary identifies the binary format and architecture, counts matching evidence by family, distinguishes payload and declared signature-region matches, and shows up to three matches at their file offsets.
 
